@@ -19,7 +19,7 @@ Each counter will have a different script.
   
   References the counter and the visual game objects to show or hide the visuals.
   
-- ** Clear Counter Script**
+- **Clear Counter Script**
 
   References the counter top point to that kitchen object knows where to be places. 
 
@@ -37,7 +37,7 @@ Each counter will have a different script.
   
   References the counter and the visual game objects to show or hide the visuals.
   
-- ** Container Counter Script**
+- **Container Counter Script**
   
   - Kitchen Object Scriptable Object - object to show when the counter is interacted with.
 
