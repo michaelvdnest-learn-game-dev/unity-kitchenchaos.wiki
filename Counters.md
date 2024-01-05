@@ -12,6 +12,8 @@ Each counter will have a different script.
 - **Counter Top Point** (inherited) - where the kitchen object will be placed
 
 - **Counter Visual** - The visual of the counter
+   
+  **Animator** When interacting with it.
 
 - **Selected** - A copy of the Counter Visual
   
