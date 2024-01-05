@@ -13,8 +13,6 @@ Each counter will have a different script.
 
 - **Counter Visual** - The visual of the counter
    
-  **Animator** When interacting with it.
-
 - **Selected** - A copy of the Counter Visual
   
   **Selected Counter Visual Script**  - Reacts to the player raised selected counter event to show or hide the select visuals
@@ -32,6 +30,8 @@ Each counter will have a different script.
 - **Counter Top Point** (inherited) - where the kitchen object will be placed
 
 - **Counter Visual** - The visual of the counter
+  
+  **Animator** When interacting with it. 
 
 - **Selected** - A copy of the Counter Visual
   
