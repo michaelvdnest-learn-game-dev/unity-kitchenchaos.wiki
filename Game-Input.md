@@ -10,6 +10,6 @@ You can also check the Input directly in the update method of any game object.
     
 ## Input System
 
-Install the new Input System via the package manager.
+Install the new Input System via the package manager. Add an Input Actions asset and configure Input Actions. The asset creates a class that can be queries for input. 
 
-Add an Input Actions asset and configure Input Actions.
+Create an empty Game Object and attached a script to it that will query the input system asset object for input. 
